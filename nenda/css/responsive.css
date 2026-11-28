@@ -1,0 +1,110 @@
+/* ===========================================================
+   NENDA responsive design
+   =========================================================== */
+
+@media (max-width: 1180px) {
+  .desktop-nav .nav-link { padding: 8px 8px; font-size: 0.82rem; }
+  .header-inner { gap: var(--s-4); }
+  .search-fields { grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr) minmax(0, 0.85fr); }
+  .search-fields .field:nth-child(5) { grid-column: 1 / 2; }
+  .search-fields .field:nth-child(6) { grid-column: 2 / 4; }
+  .search-submit { grid-column: 4 / 5; }
+  .destination-grid, .operator-grid, .feature-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+@media (max-width: 960px) {
+  .desktop-nav { display: none; }
+  .menu-btn { display: inline-grid; }
+  .mobile-top-bar { display: flex; align-items: center; gap: var(--s-2); }
+  .hero-grid { grid-template-columns: 1fr; gap: var(--s-6); }
+  .hero-art { min-height: 260px; }
+  .hero-copy { max-width: none; }
+  .results-layout { grid-template-columns: 1fr; }
+  .filter-panel { position: static; max-height: none; }
+  .booking-layout, .map-layout { grid-template-columns: 1fr; }
+  .summary-card { position: static; }
+  .split-section { grid-template-columns: 1fr; }
+  .testimonial-grid, .tips-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .footer-grid { grid-template-columns: repeat(2, 1fr); }
+  .timeline-stages { grid-template-columns: repeat(8, 1fr); }
+}
+
+@media (max-width: 720px) {
+  :root { --header-h: 62px; }
+  #main { padding-bottom: 78px; }
+  .site-footer { padding-bottom: 96px; margin-top: var(--s-8); }
+  .bottom-nav {
+    position: fixed; z-index: 210; inset: auto 0 0; height: calc(66px + env(safe-area-inset-bottom));
+    display: grid; grid-template-columns: repeat(5, 1fr); align-items: center;
+    background: var(--surface-glass); backdrop-filter: blur(18px); -webkit-backdrop-filter: blur(18px);
+    border-top: 1px solid var(--border); padding-bottom: env(safe-area-inset-bottom);
+  }
+  .bottom-nav .nav-item { position: relative; border: 0; background: none; color: var(--text-muted); display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 3px; height: 100%; font-size: 0.64rem; font-weight: 700; }
+  .bottom-nav .nav-item .icon { width: 21px; height: 21px; }
+  .bottom-nav .nav-item.active { color: var(--primary); }
+  .bottom-nav .nav-item.active::before { content: ""; position: absolute; top: 0; width: 28px; height: 3px; border-radius: 0 0 3px 3px; background: var(--primary); animation: indicator-in 240ms var(--ease); }
+  .header-actions .btn-book { display: none; }
+  .container, .container-wide { width: min(100% - 28px, var(--container)); }
+  .section { padding: var(--s-9) 0; }
+  .section-sm { padding: var(--s-8) 0; }
+  .section-head { flex-direction: column; align-items: flex-start; margin-bottom: var(--s-5); }
+  .hero { padding: var(--s-8) 0 120px; }
+  .hero-stats { gap: var(--s-5); }
+  .search-card-wrap { margin-top: -88px; }
+  .search-card { padding: var(--s-4); border-radius: var(--r-lg); }
+  .search-card-head { flex-direction: column; align-items: flex-start; gap: var(--s-3); }
+  .search-fields { grid-template-columns: 1fr 1fr; gap: var(--s-3); }
+  .search-fields .field:nth-child(1), .search-fields .field:nth-child(3) { grid-column: 1 / -1; }
+  .search-fields .swap-btn { grid-column: 1 / -1; justify-self: center; width: 40px; height: 40px; margin: -14px 0; z-index: 2; background: var(--surface); }
+  .search-fields .field:nth-child(5), .search-fields .field:nth-child(6) { grid-column: auto; }
+  .search-submit { grid-column: 1 / -1; }
+  .bus-card { grid-template-columns: 1fr; gap: var(--s-4); }
+  .bus-card-art { min-height: 92px; }
+  .bus-card-art svg { max-width: 200px; margin-inline: auto; }
+  .bus-card-journey { gap: var(--s-3); }
+  .journey-point strong { font-size: 1.05rem; }
+  .destination-grid, .testimonial-grid, .tips-grid, .operator-grid, .feature-grid, .dash-stat-grid, .journey-meta { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .destination-card .dest-art { height: 100px; }
+  .form-grid { grid-template-columns: 1fr; }
+  .form-field.full { grid-column: auto; }
+  .payment-methods { grid-template-columns: 1fr; }
+  .panel { padding: var(--s-4); }
+  .bus-shell { padding: 14px 8px 18px; border-radius: 34px 34px 18px 18px; }
+  .seat-grid { gap: 6px; }
+  .seat { border-radius: 9px 9px 6px 6px; font-size: 0.65rem; }
+  .aisle { grid-column: 3; font-size: 0.5rem; }
+  .ticket-perf { grid-template-columns: repeat(2, 1fr); gap: var(--s-4); }
+  .ticket-route .point strong { font-size: 1rem; }
+  .timeline-stages { grid-template-columns: repeat(8, 1fr); gap: 2px; }
+  .timeline-track { top: 60px; height: 4px; }
+  .timeline-bus { top: 26px; width: 42px; }
+  .road-timeline { padding-bottom: 18px; }
+  .map-frame { height: 390px; }
+  .footer-grid { grid-template-columns: 1fr 1fr; gap: var(--s-6); }
+  .cta-band { padding: var(--s-6); }
+  .modal-backdrop { align-items: end; padding: 0; }
+  .modal { max-height: 92vh; border-radius: var(--r-lg) var(--r-lg) 0 0; }
+  .toast-root { right: 12px; bottom: 82px; left: 12px; }
+  .toast { width: 100%; }
+}
+
+@media (max-width: 420px) {
+  .destination-grid, .operator-grid, .feature-grid, .dash-stat-grid, .journey-meta { grid-template-columns: 1fr 1fr; }
+  .hero-stats { flex-wrap: wrap; gap: var(--s-4); }
+  .hero-stat strong { font-size: 1.2rem; }
+  .bus-card-foot { flex-direction: column; align-items: stretch; }
+  .ticket-bottom { flex-direction: column; align-items: stretch; }
+  .qr-box { align-self: center; }
+  .track-stats { grid-template-columns: 1fr; }
+  .footer-grid { grid-template-columns: 1fr; }
+  .nav-link.active::after { left: 8px; right: 8px; }
+}
+
+@media print {
+  .site-header, .site-footer, .bottom-nav, .toast-root, .no-print, #boot-screen { display: none !important; }
+  #main { padding: 0; }
+  body { background: #fff; color: #000; }
+  .ticket-card { box-shadow: none; border: 1px solid #bbb; break-inside: avoid; }
+  .ticket-top { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  .ticket-perf::before, .ticket-perf::after { background: #fff; }
+}

@@ -1,0 +1,20 @@
+{
+  "name": "NENDA — Tanzania Smart Bus Booking",
+  "short_name": "NENDA",
+  "description": "Discover, book and track local simulated bus journeys across Tanzania.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f5f7fc",
+  "theme_color": "#0b1b3a",
+  "orientation": "portrait-primary",
+  "lang": "en",
+  "icons": [
+    {
+      "src": "./assets/icons/nenda-mark.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
